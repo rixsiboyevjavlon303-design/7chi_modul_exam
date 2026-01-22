@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Foydalanuvchilar - MockAPI</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>Foydalanuvchilar</h1>
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Ism bo‘yicha qidirish..." />
+      <button class="add-btn" onclick="openAddModal()">+ Yangi qo‘shish</button>
+    </div>
+  </header>
+
+  <div class="users-grid" id="usersGrid">
+    <p style="grid-column:1/-1; text-align:center; color:#666; padding:60px 0;">
+      Yuklanmoqda...
+    </p>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal-overlay" id="userModal">
+  <div class="modal">
+    <div class="modal-header">
+      <span id="modalTitle">Yangi foydalanuvchi</span>
+      <button class="close-btn" onclick="closeModal()">×</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-group">
+        <label>Ism Familya</label>
+        <input type="text" id="name" placeholder="Jackie Schmitt" />
+      </div>
+      <div class="form-group">
+        <label>Avatar URL</label>
+        <input type="url" id="avatar" placeholder="https://example.com/photo.jpg" />
+      </div>
+      <div class="form-group">
+        <label>Lavozim / Ish</label>
+        <input type="text" id="job" placeholder="Frontend Developer" />
+      </div>
+      <div class="form-group">
+        <label>Jins</label>
+        <select id="gender">
+          <option value="true">Erkak</option>
+          <option value="false">Ayol</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Oilaviy holat</label>
+        <div class="checkbox-group">
+          <label><input type="radio" name="isMarried" value="true"> Uylangan / Turmush qurgan</label>
+          <label><input type="radio" name="isMarried" value="false" checked> Turmush qurmagan</label>
+        </div>
+      </div>
+
+      <button id="saveBtn">Saqlash</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
